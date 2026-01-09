@@ -1,0 +1,31 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+.custom-modal {
+    position: fixed;
+    top: -25%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.5s ease;
+    z-index: 1050;
+    background: #fff;
+}
+
+.custom-modal.open {
+    top: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 1;
+    pointer-events: auto;
+    height: 270px;
+    width: 500px;
+    padding: 15px;
+    border-radius: 20px;
+    border: 1px solid #3f5c29;
+}

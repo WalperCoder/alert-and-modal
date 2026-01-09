@@ -1,0 +1,1 @@
+export type IAlert = 'primary' | 'success' | 'danger' | 'warning';
